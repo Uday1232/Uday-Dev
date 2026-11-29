@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c111d" />
+      <stop offset="100%" stop-color="#121827" />
+    </linearGradient>
+    <linearGradient id="hCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141c2e" />
+      <stop offset="100%" stop-color="#1b2438" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#hBg)" />
+  <rect x="0.5" y="0.5" width="799" height="499" rx="15.5" fill="none" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Window Header -->
+  <rect width="800" height="48" rx="16" fill="#0f172a" />
+  <rect y="32" width="800" height="16" fill="#0f172a" />
+  <line x1="0" y1="48" x2="800" y2="48" stroke="#1e293b" stroke-width="1" />
+
+  <circle cx="28" cy="24" r="6" fill="#ef4444" opacity="0.8" />
+  <circle cx="48" cy="24" r="6" fill="#f59e0b" opacity="0.8" />
+  <circle cx="68" cy="24" r="6" fill="#10b981" opacity="0.8" />
+
+  <text x="96" y="29" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" font-weight="600">HotelOS — Front Desk Operations &amp; Guest Reservation Engine</text>
+  <rect x="630" y="14" width="146" height="22" rx="11" fill="#422006" stroke="#f59e0b" stroke-width="1" />
+  <circle cx="642" cy="25" r="3.5" fill="#f59e0b" />
+  <text x="652" y="29" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Razorpay Gateway Live</text>
+
+  <!-- Metric Badges -->
+  <g transform="translate(24, 66)">
+    <rect width="176" height="66" rx="8" fill="url(#hCard)" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" font-weight="600">OCCUPANCY RATE</text>
+    <text x="16" y="50" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="800">88.4%</text>
+    <text x="96" y="49" fill="#10b981" font-family="system-ui, sans-serif" font-size="11" font-weight="600">42/48 Rooms</text>
+  </g>
+
+  <g transform="translate(216, 66)">
+    <rect width="176" height="66" rx="8" fill="url(#hCard)" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" font-weight="600">CHECK-INS TODAY</text>
+    <text x="16" y="50" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="22" font-weight="800">14</text>
+    <text x="50" y="49" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">12 Completed</text>
+  </g>
+
+  <g transform="translate(408, 66)">
+    <rect width="176" height="66" rx="8" fill="url(#hCard)" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" font-weight="600">PAYMENTS PROCESSED</text>
+    <text x="16" y="50" fill="#10b981" font-family="system-ui, sans-serif" font-size="22" font-weight="800">100%</text>
+    <text x="86" y="49" fill="#10b981" font-family="system-ui, sans-serif" font-size="11">Idempotent</text>
+  </g>
+
+  <g transform="translate(600, 66)">
+    <rect width="176" height="66" rx="8" fill="url(#hCard)" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" font-weight="600">DAILY REVENUE</text>
+    <text x="16" y="50" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="22" font-weight="800">₹84,500</text>
+  </g>
+
+  <!-- Front Desk Room Grid Display -->
+  <g transform="translate(24, 148)">
+    <rect width="752" height="250" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+    <rect width="752" height="36" rx="10" fill="#131d33" />
+    <text x="16" y="23" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" font-weight="700">LIVE ROOM AVAILABILITY &amp; GUEST RESERVATION MATRIX</text>
+    <text x="630" y="23" fill="#10b981" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Auto-Refreshed</text>
+
+    <!-- Room Tile 1 -->
+    <g transform="translate(16, 50)">
+      <rect width="170" height="90" rx="8" fill="#131d33" stroke="#059669" stroke-width="1.5" />
+      <text x="14" y="24" fill="#34d399" font-family="system-ui, sans-serif" font-size="14" font-weight="800">Room 301</text>
+      <text x="96" y="24" fill="#10b981" font-family="system-ui, sans-serif" font-size="10" font-weight="700">RESERVED</text>
+      <text x="14" y="44" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Deluxe King Suite</text>
+      <text x="14" y="60" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">Guest: Vikram Shinde</text>
+      <text x="14" y="76" fill="#10b981" font-family="system-ui, sans-serif" font-size="10" font-weight="600">✓ Razorpay Confirmed</text>
+    </g>
+
+    <!-- Room Tile 2 -->
+    <g transform="translate(200, 50)">
+      <rect width="170" height="90" rx="8" fill="#131d33" stroke="#2563eb" stroke-width="1.5" />
+      <text x="14" y="24" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="14" font-weight="800">Room 302</text>
+      <text x="86" y="24" fill="#3b82f6" font-family="system-ui, sans-serif" font-size="10" font-weight="700">CHECKED-IN</text>
+      <text x="14" y="44" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Executive City View</text>
+      <text x="14" y="60" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">Guest: Ananya Sharma</text>
+      <text x="14" y="76" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Keycard: Issued #402</text>
+    </g>
+
+    <!-- Room Tile 3 -->
+    <g transform="translate(384, 50)">
+      <rect width="170" height="90" rx="8" fill="#131d33" stroke="#334155" stroke-width="1" />
+      <text x="14" y="24" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="800">Room 303</text>
+      <text x="94" y="24" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10" font-weight="700">AVAILABLE</text>
+      <text x="14" y="44" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Standard Twin Bed</text>
+      <text x="14" y="60" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">Housekeeping: Cleaned</text>
+      <text x="14" y="76" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Ready for Walk-in</text>
+    </g>
+
+    <!-- Room Tile 4 -->
+    <g transform="translate(568, 50)">
+      <rect width="170" height="90" rx="8" fill="#131d33" stroke="#d97706" stroke-width="1.5" />
+      <text x="14" y="24" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="14" font-weight="800">Room 304</text>
+      <text x="82" y="24" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="10" font-weight="700">CHECKOUT DUE</text>
+      <text x="14" y="44" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Presidential Suite</text>
+      <text x="14" y="60" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">Guest: Dr. R. Kulkarni</text>
+      <text x="14" y="76" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Invoice: Pending Sign</text>
+    </g>
+
+    <!-- Floor 2 Quick Status Row -->
+    <g transform="translate(16, 154)">
+      <rect width="722" height="78" rx="8" fill="#111827" stroke="#1e293b" stroke-width="1" />
+      <text x="16" y="24" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="700">PAYMENT &amp; BOOKING ENGINE INTEGRATION</text>
+      <text x="16" y="46" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Razorpay Signature Verification • Idempotent Database Transactions via Spring Boot JPA</text>
+      <text x="16" y="64" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">Atomic room locking prevents simultaneous double-bookings during peak seasonal holiday traffic.</text>
+      <rect x="610" y="24" width="96" height="28" rx="6" fill="#047857" />
+      <text x="622" y="42" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Zero Overlaps</text>
+    </g>
+  </g>
+
+  <!-- Bottom Tech Bar -->
+  <g transform="translate(24, 412)">
+    <rect width="752" height="64" rx="10" fill="#131b2e" stroke="#1e293b" stroke-width="1" />
+    <text x="24" y="26" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Java 21 • Spring Boot • Spring Security • Razorpay Payment Gateway • PostgreSQL / MySQL</text>
+    <text x="24" y="46" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Automated guest invoicing, room state lifecycle management, and idempotent transaction webhook auditing.</text>
+    <rect x="646" y="18" width="88" height="26" rx="6" fill="#3b82f6" />
+    <text x="658" y="35" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Spring Boot</text>
+  </g>
+</svg>

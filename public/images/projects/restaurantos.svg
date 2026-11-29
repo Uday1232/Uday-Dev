@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="rCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131b2e" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#rBg)" />
+  <rect x="0.5" y="0.5" width="799" height="499" rx="15.5" fill="none" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Header -->
+  <rect width="800" height="48" rx="16" fill="#0f172a" />
+  <rect y="32" width="800" height="16" fill="#0f172a" />
+  <line x1="0" y1="48" x2="800" y2="48" stroke="#1e293b" stroke-width="1" />
+
+  <circle cx="28" cy="24" r="6" fill="#ef4444" opacity="0.8" />
+  <circle cx="48" cy="24" r="6" fill="#f59e0b" opacity="0.8" />
+  <circle cx="68" cy="24" r="6" fill="#10b981" opacity="0.8" />
+
+  <text x="96" y="29" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" font-weight="600">RestaurantOS — Kitchen Display System (KDS) &amp; QR Table Ordering</text>
+  <rect x="630" y="14" width="146" height="22" rx="11" fill="#1e1b4b" stroke="#6366f1" stroke-width="1" />
+  <circle cx="642" cy="25" r="3.5" fill="#818cf8" />
+  <text x="652" y="29" fill="#c7d2fe" font-family="system-ui, sans-serif" font-size="11" font-weight="600">KDS WebSockets Live</text>
+
+  <!-- Metric Strip -->
+  <g transform="translate(24, 66)">
+    <rect width="176" height="66" rx="8" fill="url(#rCard)" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" font-weight="600">OCCUPIED TABLES</text>
+    <text x="16" y="50" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="800">18 / 24</text>
+    <text x="90" y="49" fill="#10b981" font-family="system-ui, sans-serif" font-size="11">75% Load</text>
+  </g>
+
+  <g transform="translate(216, 66)">
+    <rect width="176" height="66" rx="8" fill="url(#rCard)" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" font-weight="600">IN KITCHEN</text>
+    <text x="16" y="50" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="22" font-weight="800">5 Orders</text>
+    <text x="100" y="49" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="11">Active Prep</text>
+  </g>
+
+  <g transform="translate(408, 66)">
+    <rect width="176" height="66" rx="8" fill="url(#rCard)" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" font-weight="600">AVG TICKET TIME</text>
+    <text x="16" y="50" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="22" font-weight="800">11.4m</text>
+    <text x="86" y="49" fill="#10b981" font-family="system-ui, sans-serif" font-size="11">-2.1m target</text>
+  </g>
+
+  <g transform="translate(600, 66)">
+    <rect width="176" height="66" rx="8" fill="url(#rCard)" stroke="#1e293b" stroke-width="1" />
+    <text x="16" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" font-weight="600">RECIPE DEDUCTION</text>
+    <text x="16" y="50" fill="#10b981" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Automated</text>
+  </g>
+
+  <!-- Live Kitchen Order Tickets (3 columns) -->
+  <g transform="translate(24, 148)">
+    <!-- Ticket 1: Preparing (Amber) -->
+    <g transform="translate(0, 0)">
+      <rect width="238" height="250" rx="10" fill="#0f172a" stroke="#d97706" stroke-width="1.5" />
+      <rect width="238" height="36" rx="10" fill="#78350f" />
+      <text x="14" y="23" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="12" font-weight="800">TICKET #142 • TABLE 04</text>
+      <text x="176" y="23" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="11" font-weight="700">7m ago</text>
+
+      <g transform="translate(14, 52)">
+        <text x="0" y="16" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">2x Wood-Fired Margherita</text>
+        <text x="0" y="32" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Extra Basil • Thin Crust</text>
+        <line x1="0" y1="42" x2="210" y2="42" stroke="#1e293b" stroke-width="1" />
+      </g>
+
+      <g transform="translate(14, 106)">
+        <text x="0" y="16" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">1x Truffle Mushroom Pasta</text>
+        <text x="0" y="32" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Creamy Parmesan Base</text>
+        <line x1="0" y1="42" x2="210" y2="42" stroke="#1e293b" stroke-width="1" />
+      </g>
+
+      <g transform="translate(14, 160)">
+        <text x="0" y="16" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">2x Virgin Mojito</text>
+        <text x="0" y="32" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Drink station notified</text>
+      </g>
+
+      <rect x="14" y="206" width="210" height="30" rx="6" fill="#d97706" />
+      <text x="56" y="226" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">MARK AS READY</text>
+    </g>
+
+    <!-- Ticket 2: Ready for Pickup (Emerald) -->
+    <g transform="translate(256, 0)">
+      <rect width="238" height="250" rx="10" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+      <rect width="238" height="36" rx="10" fill="#064e3b" />
+      <text x="14" y="23" fill="#d1fae5" font-family="system-ui, sans-serif" font-size="12" font-weight="800">TICKET #143 • TABLE 11</text>
+      <text x="174" y="23" fill="#d1fae5" font-family="system-ui, sans-serif" font-size="11" font-weight="700">READY</text>
+
+      <g transform="translate(14, 52)">
+        <text x="0" y="16" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">1x Pan-Seared Salmon</text>
+        <text x="0" y="32" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Asparagus, Lemon Butter</text>
+        <line x1="0" y1="42" x2="210" y2="42" stroke="#1e293b" stroke-width="1" />
+      </g>
+
+      <g transform="translate(14, 106)">
+        <text x="0" y="16" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">2x Fresh Lime Soda</text>
+        <text x="0" y="32" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Sweet &amp; Salt</text>
+        <line x1="0" y1="42" x2="210" y2="42" stroke="#1e293b" stroke-width="1" />
+      </g>
+
+      <g transform="translate(14, 160)">
+        <text x="0" y="16" fill="#34d399" font-family="system-ui, sans-serif" font-size="12" font-weight="700">✓ Food Plated &amp; Garnished</text>
+        <text x="0" y="32" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">Server Alert Dispatched</text>
+      </g>
+
+      <rect x="14" y="206" width="210" height="30" rx="6" fill="#059669" />
+      <text x="64" y="226" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">SERVE ORDER</text>
+    </g>
+
+    <!-- Ticket 3: New QR Order (Blue) -->
+    <g transform="translate(512, 0)">
+      <rect width="240" height="250" rx="10" fill="#0f172a" stroke="#2563eb" stroke-width="1.5" />
+      <rect width="240" height="36" rx="10" fill="#1e3a8a" />
+      <text x="14" y="23" fill="#dbeafe" font-family="system-ui, sans-serif" font-size="12" font-weight="800">TICKET #144 • TABLE 07</text>
+      <text x="180" y="23" fill="#dbeafe" font-family="system-ui, sans-serif" font-size="11" font-weight="700">NEW</text>
+
+      <g transform="translate(14, 52)">
+        <text x="0" y="16" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">1x Farmhouse Supreme</text>
+        <text x="0" y="32" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Ordered via QR Menu</text>
+        <line x1="0" y1="42" x2="212" y2="42" stroke="#1e293b" stroke-width="1" />
+      </g>
+
+      <g transform="translate(14, 106)">
+        <text x="0" y="16" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">2x Tiramisu Cup</text>
+        <text x="0" y="32" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Dessert Course</text>
+        <line x1="0" y1="42" x2="212" y2="42" stroke="#1e293b" stroke-width="1" />
+      </g>
+
+      <g transform="translate(14, 160)">
+        <text x="0" y="16" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="12" font-weight="700">⚡ Live Socket.IO Broadcast</text>
+        <text x="0" y="32" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">Raw stock auto-reserved</text>
+      </g>
+
+      <rect x="14" y="206" width="212" height="30" rx="6" fill="#2563eb" />
+      <text x="56" y="226" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">START COOKING</text>
+    </g>
+  </g>
+
+  <!-- Bottom Architecture Bar -->
+  <g transform="translate(24, 412)">
+    <rect width="752" height="64" rx="10" fill="#131b2e" stroke="#1e293b" stroke-width="1" />
+    <text x="24" y="26" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Next.js 14 • React 18 • Express • Socket.IO WebSockets • PostgreSQL • QR Ordering</text>
+    <text x="24" y="46" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Kitchen Display System (KDS), QR customer ordering, recipe-based inventory deduction, and live table status synchronization.</text>
+    <rect x="652" y="18" width="82" height="26" rx="6" fill="#6366f1" />
+    <text x="668" y="35" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Real-Time</text>
+  </g>
+</svg>
