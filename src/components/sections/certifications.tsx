@@ -38,8 +38,8 @@ export function Certifications() {
       <Container size="wide">
         <SectionHeader
           badge="EARNED CREDENTIALS"
-          title="Certifications &amp; Verified Credentials"
-          description="Independently verified internship completion and coursework certificates. All credentials are fully documented with official PDF records and verification IDs."
+          title="Certifications &amp; Credentials"
+          description="Internship credentials and course completion certificates."
           align="center"
         />
 
@@ -75,7 +75,7 @@ export function Certifications() {
           </div>
         )}
 
-        {/* Dynamic Gallery of Verified Certificates */}
+        {/* Certificates Gallery */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredCerts.map((cert) => (
             <Card
@@ -83,7 +83,7 @@ export function Certifications() {
               className="border-border/80 bg-card hover:border-primary/40 transition-all duration-200 flex flex-col justify-between shadow-xs group"
             >
               <div>
-                <CardHeader className="pb-3">
+                <CardHeader className="p-4 sm:p-6 pb-2 sm:pb-3">
                   <div className="flex items-center justify-between gap-2 mb-2">
                     <Badge variant="outline" className="text-[11px] font-mono">
                       {cert.category}
@@ -111,7 +111,7 @@ export function Certifications() {
                   )}
                 </CardHeader>
 
-                <CardContent className="space-y-4 pt-1">
+                <CardContent className="p-4 sm:p-6 space-y-4 pt-1">
                   {cert.credentialId && (
                     <div className="text-[11px] font-mono text-muted-foreground bg-muted/30 p-2 rounded border border-border/50">
                       <span className="text-muted-foreground/80 block text-[10px] uppercase">Credential ID:</span>
@@ -123,7 +123,7 @@ export function Certifications() {
                   {cert.skills && cert.skills.length > 0 && (
                     <div className="space-y-1.5">
                       <span className="text-[10px] font-mono uppercase text-muted-foreground block">
-                        Verified Skills:
+                        Core Skills:
                       </span>
                       <div className="flex flex-wrap gap-1">
                         {cert.skills.slice(0, 4).map((skill) => (
@@ -146,7 +146,7 @@ export function Certifications() {
               </div>
 
               {/* Action Buttons */}
-              <div className="p-6 pt-3 border-t border-border/60 flex items-center justify-between gap-2">
+              <div className="p-4 sm:p-6 pt-3 border-t border-border/60 flex flex-wrap items-center justify-between gap-2">
                 <Button
                   variant="outline"
                   size="sm"

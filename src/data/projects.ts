@@ -56,7 +56,7 @@ export const projectsData: Project[] = [
     ],
     imageUrl: '/images/projects/smarthire.svg',
     githubUrl: 'https://github.com/Uday1232/SmartHire',
-    liveDemoUrl: null, // Marked TBD per guardrails
+    liveDemoUrl: null,
     backendUrl: null,
     featured: true,
     order: 1,
@@ -172,8 +172,8 @@ export const projectsData: Project[] = [
       'REST APIs',
     ],
     imageUrl: '/images/projects/hotel-automation-system.svg',
-    githubUrl: null, // Client-based / Private repository per resume
-    liveDemoUrl: null, // Marked TBD per guardrails
+    githubUrl: null, // Private repository
+    liveDemoUrl: null,
     backendUrl: null,
     featured: true,
     order: 3,
@@ -223,7 +223,7 @@ export const projectsData: Project[] = [
     ],
     imageUrl: '/images/projects/restaurantos.svg',
     githubUrl: 'https://github.com/Uday1232/RestaurantOS',
-    liveDemoUrl: null, // Marked TBD per guardrails
+    liveDemoUrl: null,
     backendUrl: null,
     featured: false,
     order: 4,

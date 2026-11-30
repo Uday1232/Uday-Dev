@@ -46,17 +46,17 @@ export function CertificateModal({ cert, onClose }: CertificateModalProps) {
     >
       <div className="fixed inset-0" onClick={onClose} aria-hidden="true" />
 
-      <div className="relative w-full max-w-2xl max-h-[92vh] overflow-y-auto p-5 sm:p-7 rounded-2xl border border-border/90 bg-card shadow-2xl z-10 space-y-5">
+      <div className="relative w-full max-w-2xl max-h-[92vh] overflow-y-auto p-4 sm:p-7 rounded-2xl border border-border/90 bg-card shadow-2xl z-10 space-y-5">
         {/* Header Bar */}
-        <div className="flex items-start justify-between gap-4 pb-3 border-b border-border/60">
-          <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-primary/10 text-primary border border-primary/25">
-              <ShieldCheck className="w-6 h-6" />
+        <div className="flex items-start justify-between gap-3 sm:gap-4 pb-3 border-b border-border/60">
+          <div className="flex items-center gap-2.5 sm:gap-3">
+            <div className="p-2 sm:p-2.5 rounded-xl bg-primary/10 text-primary border border-primary/25 shrink-0">
+              <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6" />
             </div>
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-[10px] font-mono uppercase text-muted-foreground">
-                  Verified Credential Inspection
+                  Credential Preview
                 </span>
                 {cert.credentialType && (
                   <Badge variant="outline" className="text-[10px] font-mono py-0">
@@ -64,7 +64,7 @@ export function CertificateModal({ cert, onClose }: CertificateModalProps) {
                   </Badge>
                 )}
               </div>
-              <h3 id="cert-title" className="text-base sm:text-lg font-heading font-bold text-foreground">
+              <h3 id="cert-title" className="text-sm sm:text-lg font-heading font-bold text-foreground">
                 {cert.title}
               </h3>
             </div>
@@ -100,7 +100,7 @@ export function CertificateModal({ cert, onClose }: CertificateModalProps) {
               </a>
             </div>
 
-            <div className="relative w-full h-72 sm:h-96 rounded-xl overflow-hidden border border-border/80 bg-muted/30 shadow-inner">
+            <div className="relative w-full h-64 sm:h-96 rounded-xl overflow-hidden border border-border/80 bg-muted/30 shadow-inner">
               <iframe
                 src={`${cert.certificateUrl}#toolbar=0&navpanes=0`}
                 title={`${cert.title} PDF Document`}
@@ -130,10 +130,10 @@ export function CertificateModal({ cert, onClose }: CertificateModalProps) {
           )}
 
           <div className="flex justify-between items-center py-1">
-            <span className="text-muted-foreground">Verification Status:</span>
+            <span className="text-muted-foreground">Status:</span>
             <span className="text-emerald-400 font-semibold flex items-center gap-1">
               <CheckCircle className="w-3.5 h-3.5" />
-              Verified &amp; Authenticated Record
+              Official Credential
             </span>
           </div>
         </div>
@@ -142,7 +142,7 @@ export function CertificateModal({ cert, onClose }: CertificateModalProps) {
         {cert.skills && cert.skills.length > 0 && (
           <div className="space-y-1.5">
             <span className="text-[11px] font-mono uppercase text-muted-foreground block">
-              Associated Technical Competencies:
+              Key Skills:
             </span>
             <div className="flex flex-wrap gap-1.5">
               {cert.skills.map((skill) => (

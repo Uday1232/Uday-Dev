@@ -129,11 +129,15 @@ export interface ResourceItem {
   id: string;
   title: string;
   technology: string;
-  platform: string;
-  type: 'Documentation' | 'Course' | 'Book' | 'YouTube' | 'Guide' | 'Tool';
+  platform: 'Udemy' | 'YouTube' | string;
+  type: 'Course' | 'YouTube' | 'Bootcamp' | 'Guide' | 'Documentation' | string;
   url: string;
   creator?: string;
   description: string;
+  badge?: string;
+  topics: string[];
+  durationOrFormat?: string;
+  level?: string;
 }
 
 export interface TechnicalNote {

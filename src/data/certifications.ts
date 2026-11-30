@@ -1,8 +1,7 @@
 import { CertificationItem } from '@/types';
 
 /**
- * Strict Honesty Rule: Only earned and verified credentials are listed here.
- * Mapped directly to verified PDF certificates in /certificates/.
+ * Certifications and Credentials Data
  */
 export const certificationsData: CertificationItem[] = [
   {

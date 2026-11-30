@@ -9,8 +9,8 @@ export function Projects() {
       <Container size="wide">
         <SectionHeader
           badge="FEATURED PROJECTS"
-          title="Production-Ready Full Stack Solutions"
-          description="Explore real-world platforms engineered across Java and JavaScript/TypeScript ecosystems, featuring database concurrency control, AI integration, and real-time WebSockets."
+          title="Featured Projects"
+          description="Production applications built across Java and TypeScript ecosystems."
           align="center"
         />
 

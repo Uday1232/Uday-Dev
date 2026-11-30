@@ -77,24 +77,24 @@ export const uday: DeveloperProfile = {
         </div>
 
         {/* Code Content */}
-        <div className="p-5 font-mono text-[12px] sm:text-[13px] leading-relaxed overflow-x-auto text-muted-foreground">
+        <div className="p-3.5 sm:p-5 font-mono text-[11px] sm:text-[13px] leading-relaxed overflow-x-auto text-muted-foreground">
           <div>
             <span className="text-purple-400">interface</span>{" "}
             <span className="text-amber-300">DeveloperProfile</span> &#123;
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-blue-400">readonly</span> name: <span className="text-emerald-400">string</span>;
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-blue-400">readonly</span> title: <span className="text-emerald-400">string</span>;
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-blue-400">readonly</span> location: <span className="text-emerald-400">string</span>;
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-blue-400">readonly</span> ecosystems: <span className="text-emerald-400">string[]</span>;
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-blue-400">readonly</span> status: <span className="text-emerald-400">string</span>;
           </div>
           <div>&#125;</div>
@@ -104,29 +104,29 @@ export const uday: DeveloperProfile = {
             <span className="text-blue-300">uday</span>:{" "}
             <span className="text-amber-300">DeveloperProfile</span> = &#123;
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-slate-300">name</span>:{" "}
             <span className="text-emerald-300">&quot;{personalData.name}&quot;</span>,
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-slate-300">title</span>:{" "}
             <span className="text-emerald-300">&quot;{personalData.title}&quot;</span>,
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-slate-300">location</span>:{" "}
             <span className="text-emerald-300">&quot;{personalData.location}&quot;</span>,
           </div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">
             <span className="text-slate-300">ecosystems</span>: [
           </div>
-          <div className="pl-8 text-emerald-300">
+          <div className="pl-6 sm:pl-8 text-emerald-300">
             &quot;Java 21 / Spring Boot / Spring Security&quot;,
           </div>
-          <div className="pl-8 text-emerald-300">
+          <div className="pl-6 sm:pl-8 text-emerald-300">
             &quot;Next.js 14 / TypeScript / Node.js&quot;,
           </div>
-          <div className="pl-4">],</div>
-          <div className="pl-4">
+          <div className="pl-3 sm:pl-4">],</div>
+          <div className="pl-3 sm:pl-4">
             <span className="text-slate-300">status</span>:{" "}
             <span className="text-amber-300">&quot;Open to Opportunities&quot;</span>,
           </div>
@@ -134,12 +134,12 @@ export const uday: DeveloperProfile = {
         </div>
 
         {/* Status footer pill */}
-        <div className="px-5 py-3 bg-muted/20 border-t border-border/80 flex items-center justify-between text-xs font-mono">
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="text-muted-foreground text-[11px]">System: Ready &amp; Verified</span>
+        <div className="px-3.5 sm:px-5 py-2.5 sm:py-3 bg-muted/20 border-t border-border/80 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+          <div className="flex items-center gap-1.5 text-muted-foreground text-[10px] sm:text-[11px]">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+            <span>Java &amp; TypeScript • Pune, IN</span>
           </div>
-          <span className="text-primary text-[11px] font-semibold">B.E. Comp (7.91 CGPA)</span>
+          <span className="text-primary text-[10px] sm:text-[11px] font-semibold">B.E. Comp (7.91 CGPA)</span>
         </div>
       </div>
     </motion.div>

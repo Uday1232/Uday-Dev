@@ -34,7 +34,7 @@ const METRICS: MetricItem[] = [
     id: "overview",
     value: "7.91",
     label: "B.E. Computer CGPA",
-    period: "Completed • Graduated",
+    period: "Graduated",
     colorClass: "text-primary",
   },
   {
@@ -55,7 +55,7 @@ const METRICS: MetricItem[] = [
     id: "java",
     value: "2",
     label: "Core Ecosystems",
-    period: "Java & Full-Stack JS",
+    period: "Java & TypeScript",
     colorClass: "text-emerald-400",
   },
 ];
@@ -278,7 +278,7 @@ export function AboutNarrative() {
       </div>
 
       {/* Interactive Metric Cards (Click to switch focus) */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3.5">
         {METRICS.map((metric) => {
           const isSelected = activeLens === metric.id;
           return (
@@ -286,19 +286,19 @@ export function AboutNarrative() {
               key={metric.label}
               onClick={() => setActiveLens(metric.id)}
               className={cn(
-                "p-4 text-center cursor-pointer transition-all duration-150 border select-none group",
+                "p-3 sm:p-4 text-center cursor-pointer transition-all duration-150 border select-none group",
                 isSelected
                   ? "border-primary bg-primary/10 shadow-xs ring-1 ring-primary/30"
                   : "border-border/80 bg-card/80 hover:border-primary/40 hover:bg-card"
               )}
             >
-              <span className={cn("text-2xl sm:text-3xl font-heading font-extrabold block transition-transform group-hover:scale-105", metric.colorClass)}>
+              <span className={cn("text-xl sm:text-3xl font-heading font-extrabold block transition-transform group-hover:scale-105", metric.colorClass)}>
                 {metric.value}
               </span>
-              <span className="text-xs text-muted-foreground font-medium mt-1 block">
+              <span className="text-[11px] sm:text-xs text-muted-foreground font-medium mt-1 block line-clamp-1">
                 {metric.label}
               </span>
-              <span className="text-[11px] text-muted-foreground/80 font-mono mt-0.5 block">
+              <span className="text-[10px] sm:text-[11px] text-muted-foreground/80 font-mono mt-0.5 block truncate">
                 {metric.period}
               </span>
             </Card>

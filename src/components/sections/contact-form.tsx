@@ -19,7 +19,7 @@ type FormValues = z.infer<typeof formSchema>;
 
 export function ContactForm() {
   const [submitStatus, setSubmitStatus] = React.useState<{
-    type: "success" | "preview" | "error";
+    type: "success" | "error";
     message: string;
   } | null>(null);
 
@@ -52,17 +52,10 @@ export function ContactForm() {
       const result = await response.json();
 
       if (response.ok && result.success) {
-        if (result.previewMode) {
-          setSubmitStatus({
-            type: "preview",
-            message: result.message,
-          });
-        } else {
-          setSubmitStatus({
-            type: "success",
-            message: result.message || "Your message has been sent successfully!",
-          });
-        }
+        setSubmitStatus({
+          type: "success",
+          message: result.message || "Your message has been sent successfully!",
+        });
         reset();
       } else {
         setSubmitStatus({
@@ -79,9 +72,9 @@ export function ContactForm() {
   };
 
   return (
-    <div className="rounded-xl border border-border/80 bg-card p-6 sm:p-8 shadow-sm">
-      <h3 className="text-lg font-bold text-foreground mb-1">Send a Message</h3>
-      <p className="text-xs text-muted-foreground mb-6">
+    <div className="rounded-xl border border-border/80 bg-card p-4 sm:p-8 shadow-sm">
+      <h3 className="text-base sm:text-lg font-bold text-foreground mb-1">Send a Message</h3>
+      <p className="text-xs text-muted-foreground mb-5">
         Fill in the details below. All fields are validated server-side.
       </p>
 
@@ -91,22 +84,15 @@ export function ContactForm() {
           className={`mb-6 p-4 rounded-lg border text-xs leading-relaxed flex items-start gap-2.5 ${
             submitStatus.type === "success"
               ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-400"
-              : submitStatus.type === "preview"
-              ? "bg-blue-500/10 border-blue-500/30 text-blue-400"
               : "bg-destructive/10 border-destructive/30 text-destructive"
           }`}
           role="alert"
         >
           {submitStatus.type === "success" && <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" />}
-          {submitStatus.type === "preview" && <Info className="w-4 h-4 shrink-0 mt-0.5" />}
           {submitStatus.type === "error" && <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />}
           <div className="space-y-1">
             <p className="font-semibold">
-              {submitStatus.type === "success"
-                ? "Message Sent!"
-                : submitStatus.type === "preview"
-                ? "Received in Preview Mode"
-                : "Unable to Send Message"}
+              {submitStatus.type === "success" ? "Message Received!" : "Unable to Send Message"}
             </p>
             <p>{submitStatus.message}</p>
           </div>
@@ -218,7 +204,7 @@ export function ContactForm() {
           {isSubmitting ? (
             <>
               <Loader2 className="w-4 h-4 mr-2 animate-spin" />
-              Validating &amp; Sending...
+              Sending...
             </>
           ) : (
             <>
@@ -227,6 +213,16 @@ export function ContactForm() {
             </>
           )}
         </Button>
+
+        {/* Direct Email Fallback */}
+        <div className="pt-2 text-center">
+          <a
+            href="mailto:udaybadhe2004@gmail.com"
+            className="text-[11px] font-mono text-muted-foreground hover:text-primary transition-colors underline-offset-4 hover:underline"
+          >
+            Or send directly via email client &rarr;
+          </a>
+        </div>
       </form>
     </div>
   );

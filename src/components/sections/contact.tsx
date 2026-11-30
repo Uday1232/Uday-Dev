@@ -63,7 +63,7 @@ export function Contact() {
                 </div>
               </div>
 
-              {/* Verified Profiles */}
+              {/* Professional Profiles */}
               <div className="pt-2 border-t border-border/60">
                 <span className="text-[11px] font-mono uppercase text-muted-foreground/80 block mb-2">
                   Professional Profiles:

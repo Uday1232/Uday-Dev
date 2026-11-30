@@ -10,7 +10,7 @@ export function Learning() {
         <SectionHeader
           badge="CONTINUOUS LEARNING"
           title="Technical Growth &amp; Knowledge Base"
-          description="Active technical roadmaps, milestone tracking, and curated authoritative documentation."
+          description="Active technical roadmaps, milestone tracking, and curated learning masterclasses."
           align="center"
         />
 

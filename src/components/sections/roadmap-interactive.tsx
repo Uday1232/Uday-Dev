@@ -99,11 +99,11 @@ export function RoadmapInteractive({ items }: RoadmapInteractiveProps) {
         </div>
 
         {/* Status Filter Tabs */}
-        <div className="flex items-center gap-1.5 p-1 rounded-lg bg-muted/40 border border-border/60 text-xs font-mono">
+        <div className="flex flex-wrap items-center justify-center sm:justify-start gap-1 p-1 rounded-lg bg-muted/40 border border-border/60 text-[11px] sm:text-xs font-mono">
           <button
             onClick={() => setStatusFilter("all")}
             className={cn(
-              "px-2.5 py-1 rounded-md transition-colors",
+              "px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md transition-colors",
               statusFilter === "all"
                 ? "bg-primary text-primary-foreground font-semibold shadow-xs"
                 : "text-muted-foreground hover:text-foreground"
@@ -114,7 +114,7 @@ export function RoadmapInteractive({ items }: RoadmapInteractiveProps) {
           <button
             onClick={() => setStatusFilter("In Progress")}
             className={cn(
-              "px-2.5 py-1 rounded-md transition-colors flex items-center gap-1",
+              "px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md transition-colors flex items-center gap-1",
               statusFilter === "In Progress"
                 ? "bg-primary text-primary-foreground font-semibold shadow-xs"
                 : "text-muted-foreground hover:text-foreground"
@@ -126,7 +126,7 @@ export function RoadmapInteractive({ items }: RoadmapInteractiveProps) {
           <button
             onClick={() => setStatusFilter("Planned")}
             className={cn(
-              "px-2.5 py-1 rounded-md transition-colors flex items-center gap-1",
+              "px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md transition-colors flex items-center gap-1",
               statusFilter === "Planned"
                 ? "bg-primary text-primary-foreground font-semibold shadow-xs"
                 : "text-muted-foreground hover:text-foreground"
@@ -139,7 +139,7 @@ export function RoadmapInteractive({ items }: RoadmapInteractiveProps) {
       </div>
 
       {/* Visual Stepper Pipeline Track (Desktop & Tablet) */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-3">
         {items.map((item, idx) => {
           const isSelected = item.id === activeItem.id;
           const isInProgress = item.status === "In Progress";
@@ -148,7 +148,7 @@ export function RoadmapInteractive({ items }: RoadmapInteractiveProps) {
               key={item.id}
               onClick={() => setSelectedId(item.id)}
               className={cn(
-                "p-3 rounded-xl border text-left transition-all duration-200 select-none relative group",
+                "p-2.5 sm:p-3 rounded-xl border text-left transition-all duration-200 select-none relative group",
                 isSelected
                   ? "bg-primary/10 border-primary ring-1 ring-primary/40 shadow-sm"
                   : "bg-card border-border/80 hover:border-primary/40 hover:bg-muted/30"
@@ -162,10 +162,10 @@ export function RoadmapInteractive({ items }: RoadmapInteractiveProps) {
                   0{idx + 1}
                 </span>
 
-                <div className="flex items-center gap-1 text-[11px] font-mono">
+                <div className="flex items-center gap-1 text-[10px] sm:text-[11px] font-mono">
                   {isInProgress ? (
                     <span className="flex items-center gap-1 text-emerald-400">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
                       Active
                     </span>
                   ) : (

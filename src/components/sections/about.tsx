@@ -14,7 +14,7 @@ export function About() {
         <SectionHeader
           badge="ABOUT ME"
           title="Building Scalable Applications. Creating Meaningful Solutions."
-          description="A look into my background, backend engineering focus, dual ecosystems, and core architectural principles."
+          description="Full stack developer engineering scalable Java backends and modern TypeScript interfaces."
           align="center"
         />
 
@@ -22,14 +22,14 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
           {/* Portrait Column (4 cols on desktop, centered on mobile) */}
           <div className="lg:col-span-4 w-full flex justify-center">
-            <div className="w-full max-w-sm rounded-2xl border border-border/60 bg-card p-3 shadow-md ring-1 ring-border/40 transition-colors hover:border-primary/40">
+            <div className="w-full max-w-[280px] sm:max-w-sm rounded-2xl border border-border/60 bg-card p-3 shadow-md ring-1 ring-border/40 transition-colors hover:border-primary/40">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-card">
                 <Image
                   src={personalData.avatarUrl || "/images/uday-profile.png"}
                   alt={personalData.name}
                   fill
                   priority
-                  sizes="(max-width: 640px) 90vw, (max-width: 1024px) 380px, 350px"
+                  sizes="(max-width: 640px) 280px, (max-width: 1024px) 380px, 350px"
                   className="object-cover object-top"
                 />
               </div>
@@ -46,7 +46,7 @@ export function About() {
 
               {personalData.availability && (
                 <div className="mt-1 flex items-center justify-center gap-1.5 text-[11px] font-mono text-emerald-500">
-                  <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                   <span>{personalData.availability.status}</span>
                 </div>
               )}
@@ -92,7 +92,7 @@ export function About() {
                 {/* Key Highlights */}
                 <div className="pt-2 border-t border-border/60 space-y-1.5">
                   <span className="text-[11px] font-mono font-semibold uppercase text-foreground block">
-                    Verified Highlights:
+                    Core Focus:
                   </span>
                   <ul className="space-y-1 text-xs text-muted-foreground">
                     {eco.keyHighlights.map((hl, i) => (

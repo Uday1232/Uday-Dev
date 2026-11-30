@@ -30,24 +30,24 @@ export function Skills() {
       <Container size="wide">
         <SectionHeader
           badge="TECHNICAL SKILLS"
-          title="Verified Capabilities Across Both Ecosystems"
-          description="Every skill listed is grounded in real production projects, internship work, and automated test coverage. No arbitrary percentage bars."
+          title="Technical Skills"
+          description="Core languages, frameworks, and infrastructure tools applied across my projects and internships."
           align="center"
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {skillCategories.map((cat) => (
             <Card
               key={cat.id}
               className="border-border/80 bg-card hover:border-primary/40 transition-colors flex flex-col justify-between"
             >
-              <CardHeader className="pb-3">
+              <CardHeader className="p-4 sm:p-6 pb-2 sm:pb-3">
                 <div className="flex items-center gap-2.5 mb-1">
-                  <div className="p-2 rounded-lg bg-muted/60 border border-border/80">
+                  <div className="p-2 rounded-lg bg-muted/60 border border-border/80 shrink-0">
                     {getCategoryIcon(cat.id)}
                   </div>
                   <div>
-                    <CardTitle className="text-base text-foreground font-bold">
+                    <CardTitle className="text-sm sm:text-base text-foreground font-bold">
                       {cat.category}
                     </CardTitle>
                     {cat.description && (
@@ -59,15 +59,15 @@ export function Skills() {
                 </div>
               </CardHeader>
 
-              <CardContent className="pt-2 space-y-3">
+              <CardContent className="p-4 sm:p-6 pt-1 sm:pt-2 space-y-3">
                 <div className="flex flex-wrap gap-1.5">
                   {cat.skills.map((skill) => (
                     <span
                       key={skill.name}
                       className={
                         skill.highlighted
-                          ? "inline-flex items-center px-2.5 py-1 rounded-md text-xs font-mono font-medium bg-primary/10 text-primary border border-primary/25"
-                          : "inline-flex items-center px-2 py-0.5 rounded-md text-xs font-mono bg-muted/50 text-muted-foreground border border-border/60 hover:text-foreground transition-colors"
+                          ? "inline-flex items-center px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md text-[11px] sm:text-xs font-mono font-medium bg-primary/10 text-primary border border-primary/25"
+                          : "inline-flex items-center px-2 py-0.5 rounded-md text-[11px] sm:text-xs font-mono bg-muted/50 text-muted-foreground border border-border/60 hover:text-foreground transition-colors"
                       }
                       title={skill.context ? `Context: ${skill.context}` : undefined}
                     >
@@ -76,10 +76,10 @@ export function Skills() {
                   ))}
                 </div>
 
-                {/* Verified Context Snippets */}
+                {/* Project Context Snippets */}
                 <div className="pt-2 border-t border-border/50 space-y-1">
                   <span className="text-[10px] font-mono uppercase text-muted-foreground/80 block">
-                    Implementation Context:
+                    Project Context:
                   </span>
                   <ul className="text-[11px] text-muted-foreground space-y-0.5">
                     {cat.skills

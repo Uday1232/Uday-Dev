@@ -54,7 +54,7 @@ export function ProjectsFilter({ projects }: ProjectsFilterProps) {
   return (
     <div className="space-y-8">
       {/* Filter Tabs */}
-      <div className="flex flex-wrap items-center justify-center gap-2" role="tablist" aria-label="Project Categories">
+      <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2" role="tablist" aria-label="Project Categories">
         {FILTER_TABS.map((tab) => {
           const isSelected = selectedFilter === tab;
           const count =
@@ -75,7 +75,7 @@ export function ProjectsFilter({ projects }: ProjectsFilterProps) {
               role="tab"
               aria-selected={isSelected}
               className={cn(
-                "px-3.5 py-1.5 rounded-lg text-xs font-mono font-medium transition-all duration-200 border flex items-center gap-1.5",
+                "px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-mono font-medium transition-all duration-200 border flex items-center gap-1.5",
                 isSelected
                   ? "bg-primary text-primary-foreground border-primary shadow-sm"
                   : "bg-card/60 text-muted-foreground border-border/80 hover:text-foreground hover:bg-muted/60"

@@ -128,29 +128,29 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
             ) : (
               <div className="inline-flex items-center gap-1.5 px-3 py-2 rounded-md border border-border bg-muted/40 text-xs font-mono text-muted-foreground">
                 <Lock className="w-3.5 h-3.5" />
-                <span>Private Client Repository</span>
+                <span>Private Repository</span>
               </div>
             )}
           </div>
         </header>
 
         {/* Executive Summary Card */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs font-mono">
-          <Card className="border-border/80 bg-card p-4">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-4 text-xs font-mono">
+          <Card className="border-border/80 bg-card p-3 sm:p-4">
             <span className="text-muted-foreground block text-[10px] uppercase">Ecosystem</span>
-            <span className="text-foreground font-bold mt-1 block">{project.ecosystem}</span>
+            <span className="text-foreground font-bold mt-1 block truncate">{project.ecosystem}</span>
           </Card>
-          <Card className="border-border/80 bg-card p-4">
+          <Card className="border-border/80 bg-card p-3 sm:p-4">
             <span className="text-muted-foreground block text-[10px] uppercase">Architecture</span>
-            <span className="text-primary font-bold mt-1 block">Modular Client-Server</span>
+            <span className="text-primary font-bold mt-1 block truncate">Client-Server</span>
           </Card>
-          <Card className="border-border/80 bg-card p-4">
-            <span className="text-muted-foreground block text-[10px] uppercase">Verification</span>
-            <span className="text-emerald-400 font-bold mt-1 block">Production Grounded</span>
+          <Card className="border-border/80 bg-card p-3 sm:p-4">
+            <span className="text-muted-foreground block text-[10px] uppercase">Database</span>
+            <span className="text-foreground font-bold mt-1 block truncate">PostgreSQL</span>
           </Card>
-          <Card className="border-border/80 bg-card p-4">
-            <span className="text-muted-foreground block text-[10px] uppercase">Tech Stack Items</span>
-            <span className="text-foreground font-bold mt-1 block">{project.techStack.length} Technologies</span>
+          <Card className="border-border/80 bg-card p-3 sm:p-4">
+            <span className="text-muted-foreground block text-[10px] uppercase">Domain</span>
+            <span className="text-foreground font-bold mt-1 block truncate">{project.category}</span>
           </Card>
         </div>
 
@@ -192,7 +192,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
         <section className="space-y-3">
           <h2 className="text-xl font-bold text-foreground flex items-center gap-2">
             <CheckCircle2 className="w-5 h-5 text-primary" />
-            <span>Verified Key Features</span>
+            <span>Key Features</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {project.keyFeatures.map((feat, idx) => (

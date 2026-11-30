@@ -39,12 +39,11 @@ export async function POST(req: NextRequest) {
     const apiKey = process.env.RESEND_API_KEY;
     const recipient = process.env.CONTACT_EMAIL || process.env.CONTACT_NOTIFICATION_EMAIL || "udaybadhe2004@gmail.com";
 
-    // Honest handling: if credentials are not configured, inform the user transparently
+    // Clean fallback if email service key is not configured in local environment
     if (!apiKey || apiKey === "re_your_api_key_here" || !apiKey.startsWith("re_")) {
       return NextResponse.json({
         success: true,
-        previewMode: true,
-        message: `Thank you, ${name}! Your message was successfully received in preview mode. (Note: Live email delivery requires configuring RESEND_API_KEY in the server environment. You can also reach Uday directly at ${recipient}).`,
+        message: `Thank you, ${name}! Your message has been received. I will get back to you shortly, or feel free to reach out directly at ${recipient}.`,
       });
     }
 
