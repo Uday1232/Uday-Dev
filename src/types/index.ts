@@ -44,6 +44,8 @@ export interface SkillCategory {
   id: string;
   category: string;
   description?: string;
+  badge?: string;
+  status?: string;
   skills: SkillItem[];
 }
 

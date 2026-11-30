@@ -12,14 +12,14 @@ export const learningData: LearningItem[] = [
     relatedTech: ['System Design', 'Redis', 'Kafka', 'PostgreSQL Sharding', 'Microservices'],
   },
   {
-    id: 'spring-ai',
-    topic: 'Spring AI & Enterprise LLM Integration',
-    category: 'Backend & AI',
+    id: 'ai-engineering',
+    topic: 'AI Engineering (Currently Learning)',
+    category: 'Generative AI & LLMs',
     status: 'In Progress',
     startDate: 'November 2024',
     description:
-      'Exploring Spring AI 2.0 primitives, structured output parsing with Google Gemini API, pgvector semantic search embeddings, and automated interview question pipelines implemented in SmartHire.',
-    relatedTech: ['Spring Boot', 'Spring AI', 'Google Gemini AI', 'pgvector', 'RAG'],
+      'Active learning track referencing Udemy: "Complete Generative AI Course With Langchain and Huggingface". Focused on integrating LLMs into backend applications, designing RAG pipelines with vector databases, and orchestrating autonomous AI agent workflows using LangChain and Spring AI.',
+    relatedTech: ['LLMs', 'Prompt Engineering', 'RAG', 'Vector Databases', 'AI Agents', 'Spring AI / Python'],
   },
   {
     id: 'k8s-cloud',

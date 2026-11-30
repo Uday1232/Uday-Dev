@@ -17,10 +17,10 @@ export const skillCategories: SkillCategory[] = [
     category: 'Backend Development',
     description: 'Server frameworks, authentication architectures, and API design',
     skills: [
-      { name: 'Spring Boot', highlighted: true, context: 'Enterprise hiring drives, modular REST architectures' },
+      { name: 'Spring Boot', highlighted: true, context: 'Recruitment platform backend, modular RESTful APIs' },
       { name: 'Spring Security', highlighted: true, context: 'JWT filters, RBAC guards, Google OAuth2 sign-in' },
       { name: 'Spring Data JPA / Hibernate', highlighted: true, context: 'Relational entity mappings and optimized query methods' },
-      { name: 'Node.js & Express.js', highlighted: true, context: 'High-throughput event servers, RESTful endpoints' },
+      { name: 'Node.js & Express.js', highlighted: true, context: 'RESTful API endpoints, Socket.IO event servers' },
       { name: 'Socket.IO (WebSockets)', highlighted: true, context: 'Store-scoped real-time order state broadcasts' },
       { name: 'JWT & RBAC Security', highlighted: true, context: 'Multi-role authentication, refresh tokens, bcrypt hashing' },
       { name: 'RESTful API Design', highlighted: true, context: 'HTTP status codes, structured JSON payloads, idempotency' },
@@ -46,7 +46,7 @@ export const skillCategories: SkillCategory[] = [
     description: 'Data persistence, relational schema management, transactions, and caching',
     skills: [
       { name: 'PostgreSQL', highlighted: true, context: 'Transactions, row-level locks, JSONB aggregations, B-Tree indexes' },
-      { name: 'Redis', highlighted: true, context: 'Sub-millisecond analytics caching with 10-minute TTL' },
+      { name: 'Redis', highlighted: true, context: 'Analytics query caching with 10-minute TTL and automated invalidation' },
       { name: 'Prisma ORM', highlighted: true, context: 'Type-safe database client and multi-table transactions' },
       { name: 'MySQL', highlighted: false, context: 'Relational data queries, joins, and indexing' },
     ],
@@ -57,7 +57,7 @@ export const skillCategories: SkillCategory[] = [
     description: 'Containerization, cloud infrastructure, deployment, and version control',
     skills: [
       { name: 'Docker & Docker Compose', highlighted: true, context: 'Multi-stage builds, isolated local database & app orchestration' },
-      { name: 'AWS (EC2, RDS, S3)', highlighted: true, context: 'Production hosting for Hotel Automation System backend' },
+      { name: 'AWS (EC2, RDS, S3)', highlighted: true, context: 'Cloud deployment configuration and Docker containerization' },
       { name: 'Vercel & Render', highlighted: true, context: 'Continuous deployment for Next.js frontend and Express backend' },
       { name: 'Git & GitHub', highlighted: true, context: 'Feature branching, version control, and team workflows' },
     ],
@@ -72,6 +72,20 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Flyway', highlighted: true, context: 'Automated database schema migrations on Spring Boot startup' },
       { name: 'Jest & Supertest', highlighted: true, context: '42 automated tests for auth, RBAC, and concurrency' },
       { name: 'Postman', highlighted: false, context: 'API contract testing and mock request collections' },
+    ],
+  },
+  {
+    id: 'ai-engineering',
+    category: 'AI Engineering',
+    badge: 'Currently Learning',
+    description: 'Active learning track: LLMs, RAG architectures, vector search, and agentic workflows',
+    skills: [
+      { name: 'LLMs', highlighted: true, context: 'Model prompting, context windows & API integration' },
+      { name: 'Prompt Engineering', highlighted: true, context: 'Structured JSON schemas and dynamic prompt templates' },
+      { name: 'RAG', highlighted: true, context: 'Retrieval-Augmented Generation with document ingestion' },
+      { name: 'Vector Databases', highlighted: true, context: 'Semantic search embeddings (Chroma / FAISS / Pinecone)' },
+      { name: 'AI Agents', highlighted: true, context: 'Multi-agent coordination and autonomous tool calling' },
+      { name: 'Spring AI / Python', highlighted: true, context: 'Backend LLM orchestration via Spring AI and Python' },
     ],
   },
 ];

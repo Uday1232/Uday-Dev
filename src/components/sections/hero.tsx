@@ -59,9 +59,9 @@ export function Hero() {
             </p>
 
             <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed max-w-2xl">
-              Specialized in engineering robust backend microservices with{" "}
-              <strong className="text-foreground font-semibold">Java 21 &amp; Spring Boot</strong>, and reactive, high-performance web systems with{" "}
-              <strong className="text-foreground font-semibold">Next.js 14, React 18 &amp; Node.js</strong>. Focused on clean architecture, database reliability, and scalable API design.
+              Specializing in backend development with{" "}
+              <strong className="text-foreground font-semibold">Java 21 &amp; Spring Boot</strong>, and modern web applications with{" "}
+              <strong className="text-foreground font-semibold">Next.js 14, React 18 &amp; Node.js</strong>. Focused on clean architecture, database reliability, and RESTful API design.
             </p>
 
             {/* Location & Ecosystem Chips */}

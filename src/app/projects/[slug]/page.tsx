@@ -90,7 +90,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
             </span>
             {project.featured && (
               <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-primary/10 text-primary border border-primary/25">
-                Featured System
+                Featured Project
               </span>
             )}
           </div>

@@ -14,7 +14,7 @@ export function About() {
         <SectionHeader
           badge="ABOUT ME"
           title="Building Scalable Applications. Creating Meaningful Solutions."
-          description="Full stack developer engineering scalable Java backends and modern TypeScript interfaces."
+          description="Full stack developer focused on Java backend systems and modern TypeScript applications."
           align="center"
         />
 

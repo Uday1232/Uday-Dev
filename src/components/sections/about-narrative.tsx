@@ -40,7 +40,7 @@ const METRICS: MetricItem[] = [
   {
     id: "principles",
     value: "4",
-    label: "Production Apps",
+    label: "Full-Stack Projects",
     period: "Java & TypeScript",
     colorClass: "text-secondary",
   },
@@ -165,7 +165,7 @@ export function AboutNarrative() {
             </h3>
 
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Engineering enterprise-grade backend services with <strong className="text-foreground">Java 21, Spring Boot, Spring Data JPA, and PostgreSQL</strong>. Experienced in building clean REST APIs, handling database migrations via Flyway, and securing endpoints with Spring Security.
+              Developing modular backend services with <strong className="text-foreground">Java 21, Spring Boot, Spring Data JPA, and PostgreSQL</strong>. Experienced in building clean REST APIs, handling database migrations via Flyway, and securing endpoints with Spring Security.
             </p>
 
             <ul className="space-y-2 text-xs text-muted-foreground">
@@ -184,7 +184,7 @@ export function AboutNarrative() {
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                 <span>
-                  <strong className="text-foreground">Internship Experience:</strong> Developed scalable Java REST APIs at Technogrowth Software Solutions in an Agile environment.
+                  <strong className="text-foreground">Internship Experience:</strong> Developed modular Java REST APIs at Technogrowth Software Solutions in an Agile environment.
                 </span>
               </li>
             </ul>
@@ -258,7 +258,7 @@ export function AboutNarrative() {
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                 <span>
-                  <strong className="text-foreground">Production-First Code:</strong> Containerized Docker configurations, schema migrations, and thorough automated testing.
+                  <strong className="text-foreground">Reliable &amp; Tested Code:</strong> Containerized Docker configurations, schema migrations, and automated testing.
                 </span>
               </li>
               <li className="flex items-start gap-2">

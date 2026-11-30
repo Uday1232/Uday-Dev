@@ -12,7 +12,7 @@ export const projectsData: Project[] = [
     problemStatement:
       'Traditional recruitment processes rely on disjointed spreadsheets and manual resume screenings, which leads to slow hiring cycles, inconsistent evaluation criteria, and excessive administrative overhead across multi-round interview drives.',
     solutionArchitecture:
-      'Architected a modular client-server system featuring a React.js (MUI) frontend and a Spring Boot backend following RESTful API principles. Secured with 3-tier Role-Based Access Control (Super Admin, Company Admin, Interviewer) powered by Spring Security, JWT, and Google OAuth2. Connected to Google Gemini AI via Spring AI for automated candidate profile extraction from PDF/DOCX resumes and dynamically generated interview questions tailored to round difficulty. Managed PostgreSQL relational schemas using Spring Data JPA, with Flyway managing startup database migrations.',
+      'Developed a modular client-server system featuring a React.js (MUI) frontend and a Spring Boot backend following RESTful API principles. Secured with 3-tier Role-Based Access Control (Super Admin, Company Admin, Interviewer) powered by Spring Security, JWT, and Google OAuth2. Connected to Google Gemini AI via Spring AI for automated candidate profile extraction from PDF/DOCX resumes and dynamically generated interview questions tailored to round difficulty. Managed PostgreSQL relational schemas using Spring Data JPA, with Flyway managing startup database migrations.',
     keyFeatures: [
       'Full-stack hiring drive management with configurable interview rounds and pipeline stages.',
       'Bulk candidate import via Excel file parsing (Apache POI) and structured resume ingestion (Apache PDFBox).',
@@ -68,7 +68,7 @@ export const projectsData: Project[] = [
     category: 'JavaScript / TypeScript',
     ecosystem: 'TypeScript',
     shortDescription:
-      'A production-ready, full-stack multi-store restaurant POS and order management platform built with 100% TypeScript, real-time WebSockets, database row-level locking, and Redis caching.',
+      'A deployed full-stack multi-store restaurant POS and order management application built with TypeScript, Socket.IO WebSockets, PostgreSQL row-level locking, and Redis caching.',
     problemStatement:
       'Multi-outlet retail and restaurant chains face race conditions when multiple staff update orders concurrently, slow analytics aggregations across high transaction volumes, and out-of-sync status updates between front-of-house and kitchen displays.',
     solutionArchitecture:
@@ -129,15 +129,15 @@ export const projectsData: Project[] = [
   {
     id: 'hotel-automation-system',
     title: 'Hotel Automation System',
-    subtitle: 'Production Hotel Management & Automation Platform',
+    subtitle: 'Hotel Management & Reservation Booking System',
     category: 'Java Full Stack',
     ecosystem: 'Java',
     shortDescription:
-      'A production-ready, client-based hotel management platform end-to-end with automated room allocation, real-time booking, dynamic pricing, and transactional Razorpay payment processing.',
+      'A full-stack hotel management and reservation system with automated room allocation, real-time booking, dynamic pricing rules, and transactional Razorpay payment processing.',
     problemStatement:
       'Hotel businesses often struggle with booking overlaps, manual check-in friction, payment reconciliation discrepancies, and delayed operational reporting across reservations and housekeeping.',
     solutionArchitecture:
-      'Architected a scalable modular backend using Java 21, Spring Boot, and Spring Security, backed by a React.js client interface. Engineered a secure authentication pipeline featuring RBAC, JWT, refresh tokens, and OTP recovery for account security. Integrated Razorpay payment gateway workflows using cryptographic signature verification and idempotency handling to prevent duplicate transactions. Implemented asynchronous processing for background analytics generation and operational alerts. Containerized with Docker and deployed on AWS EC2.',
+      'Architected a modular backend using Java 21, Spring Boot, and Spring Security, backed by a React.js client interface. Engineered a secure authentication pipeline featuring RBAC, JWT, refresh tokens, and OTP recovery for account security. Integrated Razorpay payment gateway workflows using cryptographic signature verification and idempotency handling to prevent duplicate transactions. Implemented asynchronous processing for background analytics generation and operational alerts. Containerized with Docker and configured for cloud deployment.',
     keyFeatures: [
       'Automated booking system with real-time room availability calculation and automated room allocation.',
       'Dynamic pricing rules based on seasonality and occupancy demand.',

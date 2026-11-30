@@ -3,7 +3,7 @@ import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { SectionHeader } from "@/components/ui/section-header";
 import { Badge } from "@/components/ui/badge";
 import { skillCategories } from "@/data";
-import { Code, Server, Layout, Database, Cloud, Wrench } from "lucide-react";
+import { Code, Server, Layout, Database, Cloud, Wrench, Sparkles } from "lucide-react";
 
 export function Skills() {
   const getCategoryIcon = (id: string) => {
@@ -20,6 +20,8 @@ export function Skills() {
         return <Cloud className="w-5 h-5 text-violet-400" />;
       case "tools-integrations":
         return <Wrench className="w-5 h-5 text-rose-400" />;
+      case "ai-engineering":
+        return <Sparkles className="w-5 h-5 text-purple-400" />;
       default:
         return <Code className="w-5 h-5 text-primary" />;
     }
@@ -46,10 +48,17 @@ export function Skills() {
                   <div className="p-2 rounded-lg bg-muted/60 border border-border/80 shrink-0">
                     {getCategoryIcon(cat.id)}
                   </div>
-                  <div>
-                    <CardTitle className="text-sm sm:text-base text-foreground font-bold">
-                      {cat.category}
-                    </CardTitle>
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <CardTitle className="text-sm sm:text-base text-foreground font-bold">
+                        {cat.category}
+                      </CardTitle>
+                      {cat.badge && (
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono font-medium bg-amber-500/10 text-amber-500 dark:text-amber-400 border border-amber-500/25">
+                          {cat.badge}
+                        </span>
+                      )}
+                    </div>
                     {cat.description && (
                       <p className="text-[11px] text-muted-foreground mt-0.5 line-clamp-1">
                         {cat.description}
@@ -76,10 +85,10 @@ export function Skills() {
                   ))}
                 </div>
 
-                {/* Project Context Snippets */}
+                {/* Project / Learning Context Snippets */}
                 <div className="pt-2 border-t border-border/50 space-y-1">
                   <span className="text-[10px] font-mono uppercase text-muted-foreground/80 block">
-                    Project Context:
+                    {cat.id === "ai-engineering" ? "Learning Context:" : "Project Context:"}
                   </span>
                   <ul className="text-[11px] text-muted-foreground space-y-0.5">
                     {cat.skills

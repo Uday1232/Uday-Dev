@@ -7,9 +7,9 @@ export const experienceData: ExperienceItem[] = [
     location: 'Pune, Maharashtra, India',
     duration: '26 Dec 2024 – 25 Jan 2025',
     bullets: [
-      'Developed and maintained scalable Java backend modules, enhancing application reliability.',
+      'Developed and maintained modular Java backend services, enhancing application reliability.',
       'Built and integrated RESTful APIs using Core Java and Hibernate for efficient data flow.',
-      'Implemented business logic and database integration for enterprise client requirements.',
+      'Implemented business logic and database persistence for application modules.',
       'Collaborated in an Agile development environment using Git, clean code practices, and version control.',
     ],
     techStack: ['Java', 'Hibernate', 'REST APIs', 'SQL', 'Git', 'Agile'],
