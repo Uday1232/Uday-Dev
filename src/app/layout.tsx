@@ -1,15 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Navbar, Footer, BackToTop } from "@/components/layout";
 import { personalData } from "@/data";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
-const fontHeading = Plus_Jakarta_Sans({
-  subsets: ["latin"],
+// Fonts are self-hosted (OFL-1.1, latin subset, variable weight) so production
+// builds never depend on fetching from Google Fonts at build time.
+const inter = localFont({
+  src: "./fonts/inter-latin-variable.woff2",
+  variable: "--font-sans",
+  weight: "100 900",
+  display: "swap",
+});
+const fontHeading = localFont({
+  src: "./fonts/plus-jakarta-sans-latin-variable.woff2",
   variable: "--font-heading",
-  weight: ["500", "600", "700", "800"],
+  weight: "200 800",
+  display: "swap",
 });
 
 export const viewport: Viewport = {
